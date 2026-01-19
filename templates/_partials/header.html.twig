@@ -1,0 +1,26 @@
+<header>
+    <nav class="navbar bg-base-100 shadow-sm">
+        <div class="flex-1">
+            <a href="" class="btn btn-ghost text-xl">Ashan</a>
+        </div>
+        <div class="flex-none">
+            <ul class="menu menu-horizontal px-1">
+                <li><a href="">Accueil</a></li>
+                <li><a href="">Contact</a></li>
+                <li>
+                    <details>
+                        <summary>Navigation</summary>
+                        <ul class="bg-base-100 rounded-t-none p-2">
+                            {% if app.user is defined and app.user %}
+                                <li><a href="">Mon compte</a></li>
+                                <li><a href="">Déconnexion</a></li>
+                                {% else %}
+                                <li><a href="">Connexion</a></li>
+                            {% endif %}
+                        </ul>
+                    </details>
+                </li>
+            </ul>
+        </div>
+    </nav>
+</header>
